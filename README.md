@@ -1,3 +1,13 @@
+## Français
+
+Dépôt du projet Bitgesell (BGL), une cryptomonnaie mettant l’accent sur la rareté. Exemple : étudier le code du réseau et ses mécanismes ; vérifiez les risques et l’état du projet avant tout usage financier.
+
+## English
+
+Repository for Bitgesell (BGL), a digital currency emphasizing scarcity. Example: study the network code and mechanisms; review project status and risks before any financial use.
+
+---
+
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
